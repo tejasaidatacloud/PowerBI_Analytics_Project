@@ -1,0 +1,31 @@
+EMPLOYEE_KEY,EMPLOYEE_ID,EMPLOYEE_NAME,EMAIL,DEPARTMENT,JOB_TITLE,MANAGER_ID,HIRE_DATE,TERMINATION_DATE,IS_ACTIVE,REGION_KEY,CREATED_AT,UPDATED_AT
+1,EMP-0001,William Jones,william.jones@company.com,Customer Success,CS Manager,,2019-08-16,,True,6,2024-01-01 00:00:00,2024-01-01 00:00:00
+2,EMP-0002,Linda Smith,linda.smith@company.com,Pre-Sales,Solution Engineer,,2022-03-10,,True,7,2024-01-01 00:00:00,2024-01-01 00:00:00
+3,EMP-0003,Barbara Jones,barbara.jones@company.com,Pre-Sales,Solution Engineer,,2020-12-26,,True,4,2024-01-01 00:00:00,2024-01-01 00:00:00
+4,EMP-0004,Patricia Williams,patricia.williams@company.com,Pre-Sales,Solution Engineer,,2022-10-31,,True,1,2024-01-01 00:00:00,2024-01-01 00:00:00
+5,EMP-0005,Sarah Smith,sarah.smith@company.com,Pre-Sales,Solution Engineer,,2023-03-02,,True,2,2024-01-01 00:00:00,2024-01-01 00:00:00
+6,EMP-0006,Richard White,richard.white@company.com,Support,Support Engineer,EMP-0004,2020-04-08,,True,5,2024-01-01 00:00:00,2024-01-01 00:00:00
+7,EMP-0007,Linda Jackson,linda.jackson@company.com,Sales,Account Executive,EMP-0003,2023-06-02,,True,3,2024-01-01 00:00:00,2024-01-01 00:00:00
+8,EMP-0008,Thomas Thomas,thomas.thomas@company.com,Sales,Account Executive,EMP-0001,2020-06-13,,True,4,2024-01-01 00:00:00,2024-01-01 00:00:00
+9,EMP-0009,Sarah Jackson,sarah.jackson@company.com,Support,Support Engineer,EMP-0004,2018-06-11,,True,5,2024-01-01 00:00:00,2024-01-01 00:00:00
+10,EMP-0010,Richard Davis,richard.davis@company.com,Customer Success,CS Manager,EMP-0002,2022-05-15,,True,2,2024-01-01 00:00:00,2024-01-01 00:00:00
+11,EMP-0011,Linda Miller,linda.miller@company.com,Customer Success,CS Manager,EMP-0002,2019-12-21,,True,4,2024-01-01 00:00:00,2024-01-01 00:00:00
+12,EMP-0012,Linda Jones,linda.jones@company.com,Customer Success,CS Manager,EMP-0002,2019-02-09,,True,3,2024-01-01 00:00:00,2024-01-01 00:00:00
+13,EMP-0013,Robert Garcia,robert.garcia@company.com,Pre-Sales,Solution Engineer,EMP-0005,2020-08-08,,True,8,2024-01-01 00:00:00,2024-01-01 00:00:00
+14,EMP-0014,Richard Anderson,richard.anderson@company.com,Operations,Operations Manager,EMP-0001,2020-06-19,,True,8,2024-01-01 00:00:00,2024-01-01 00:00:00
+15,EMP-0015,Thomas Taylor,thomas.taylor@company.com,Customer Success,CS Manager,EMP-0001,2021-04-26,,True,6,2024-01-01 00:00:00,2024-01-01 00:00:00
+16,EMP-0016,Robert Taylor,robert.taylor@company.com,Pre-Sales,Solution Engineer,EMP-0001,2020-07-14,,True,1,2024-01-01 00:00:00,2024-01-01 00:00:00
+17,EMP-0017,Patricia Taylor,patricia.taylor@company.com,Sales,Account Executive,EMP-0001,2021-08-13,,True,7,2024-01-01 00:00:00,2024-01-01 00:00:00
+18,EMP-0018,Thomas Johnson,thomas.johnson@company.com,Pre-Sales,Solution Engineer,EMP-0005,2023-02-05,,True,4,2024-01-01 00:00:00,2024-01-01 00:00:00
+19,EMP-0019,Richard Martin,richard.martin@company.com,Support,Support Engineer,EMP-0001,2018-11-05,,True,8,2024-01-01 00:00:00,2024-01-01 00:00:00
+20,EMP-0020,Linda Anderson,linda.anderson@company.com,Sales,Account Executive,EMP-0002,2020-10-30,,True,1,2024-01-01 00:00:00,2024-01-01 00:00:00
+21,EMP-0021,Elizabeth Harris,elizabeth.harris@company.com,Pre-Sales,Solution Engineer,EMP-0005,2020-12-09,,True,3,2024-01-01 00:00:00,2024-01-01 00:00:00
+22,EMP-0022,Patricia Thomas,patricia.thomas@company.com,Customer Success,CS Manager,EMP-0004,2020-03-04,,True,6,2024-01-01 00:00:00,2024-01-01 00:00:00
+23,EMP-0023,Maria Anderson,maria.anderson@company.com,Sales,Account Executive,EMP-0001,2019-11-07,,True,7,2024-01-01 00:00:00,2024-01-01 00:00:00
+24,EMP-0024,Jennifer Wilson,jennifer.wilson@company.com,Support,Support Engineer,EMP-0002,2022-11-24,,True,6,2024-01-01 00:00:00,2024-01-01 00:00:00
+25,EMP-0025,Robert Jones,robert.jones@company.com,Customer Success,CS Manager,EMP-0004,2019-09-28,,True,3,2024-01-01 00:00:00,2024-01-01 00:00:00
+26,EMP-0026,Robert Taylor,robert.taylor@company.com,Support,Support Engineer,EMP-0003,2020-02-11,,True,3,2024-01-01 00:00:00,2024-01-01 00:00:00
+27,EMP-0027,Robert White,robert.white@company.com,Support,Support Engineer,EMP-0001,2020-01-12,,True,6,2024-01-01 00:00:00,2024-01-01 00:00:00
+28,EMP-0028,Jennifer Garcia,jennifer.garcia@company.com,Operations,Operations Manager,EMP-0004,2019-12-01,,True,4,2024-01-01 00:00:00,2024-01-01 00:00:00
+29,EMP-0029,Elizabeth Jones,elizabeth.jones@company.com,Operations,Operations Manager,EMP-0003,2018-06-08,,True,2,2024-01-01 00:00:00,2024-01-01 00:00:00
+30,EMP-0030,Maria Anderson,maria.anderson@company.com,Support,Support Engineer,EMP-0005,2018-09-26,,True,7,2024-01-01 00:00:00,2024-01-01 00:00:00

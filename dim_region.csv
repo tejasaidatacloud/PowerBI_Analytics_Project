@@ -1,0 +1,9 @@
+REGION_KEY,REGION_ID,REGION_NAME,COUNTRY,COUNTRY_CODE,CONTINENT,TIMEZONE,CURRENCY_CODE,IS_ACTIVE,CREATED_AT
+1,REG-001,North America - East,United States,US,North America,America/New_York,USD,True,2024-01-01 00:00:00
+2,REG-002,North America - West,United States,US,North America,America/Los_Angeles,USD,True,2024-01-01 00:00:00
+3,REG-003,Europe - West,United Kingdom,GB,Europe,Europe/London,GBP,True,2024-01-01 00:00:00
+4,REG-004,Europe - Central,Germany,DE,Europe,Europe/Berlin,EUR,True,2024-01-01 00:00:00
+5,REG-005,Asia Pacific - ANZ,Australia,AU,Asia Pacific,Australia/Sydney,AUD,True,2024-01-01 00:00:00
+6,REG-006,Asia Pacific - SEA,Singapore,SG,Asia Pacific,Asia/Singapore,SGD,True,2024-01-01 00:00:00
+7,REG-007,Latin America,Brazil,BR,Latin America,America/Sao_Paulo,BRL,True,2024-01-01 00:00:00
+8,REG-008,Middle East & Africa,UAE,AE,Middle East & Africa,Asia/Dubai,AED,True,2024-01-01 00:00:00

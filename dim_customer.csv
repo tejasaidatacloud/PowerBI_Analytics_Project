@@ -1,0 +1,101 @@
+CUSTOMER_KEY,CUSTOMER_ID,CUSTOMER_NAME,EMAIL,PHONE,SEGMENT,INDUSTRY,REGION_KEY,CITY,STATE,COUNTRY,POSTAL_CODE,ACQUISITION_DATE,ACQUISITION_CHANNEL,IS_ACTIVE,CUSTOMER_TIER,LIFETIME_VALUE,CREATED_AT,UPDATED_AT
+1,CUST-0001,Linda Smith,linda.smith@example.com,+1-555-9935,Consumer,Technology,4,Singapore,DE,United States,13905,2020-07-28,Organic,True,Silver,45418.94,2024-01-01 00:00:00,2024-01-01 00:00:00
+2,CUST-0002,William Davis,william.davis@example.com,+1-555-9928,Non-Profit,Finance,1,London,DE,Singapore,46463,2023-08-23,Organic,True,Gold,112687.77,2024-01-01 00:00:00,2024-01-01 00:00:00
+3,CUST-0003,Barbara White,barbara.white@example.com,+1-555-2674,Consumer,Technology,5,Berlin,NY,Australia,55082,2021-11-20,Direct,True,Silver,31940.42,2024-01-01 00:00:00,2024-01-01 00:00:00
+4,CUST-0004,David Johnson,david.johnson@example.com,+1-555-2291,Government,Manufacturing,2,Sydney,BR,UAE,91070,2022-02-14,Referral,True,Gold,194650.04,2024-01-01 00:00:00,2024-01-01 00:00:00
+5,CUST-0005,William Williams,william.williams@example.com,+1-555-4814,Enterprise,Technology,4,Berlin,AU,Germany,93320,2020-06-12,Referral,True,Gold,154840.6,2024-01-01 00:00:00,2024-01-01 00:00:00
+6,CUST-0006,Barbara Thomas,barbara.thomas@example.com,+1-555-2169,Consumer,Manufacturing,4,Dubai,GB,Singapore,42087,2023-12-08,Paid Search,True,Gold,134364.86,2024-01-01 00:00:00,2024-01-01 00:00:00
+7,CUST-0007,Thomas Jackson,thomas.jackson@example.com,+1-555-4752,Consumer,Technology,4,São Paulo,AU,Germany,45093,2020-04-24,Organic,True,Gold,137238.24,2024-01-01 00:00:00,2024-01-01 00:00:00
+8,CUST-0008,William Anderson,william.anderson@example.com,+1-555-8517,SMB,Retail,8,Sydney,GB,United Kingdom,83579,2023-08-09,Direct,True,Silver,79730.75,2024-01-01 00:00:00,2024-01-01 00:00:00
+9,CUST-0009,David White,david.white@example.com,+1-555-9348,Non-Profit,Finance,7,New York,BR,United States,24371,2020-10-10,Paid Search,True,Silver,73037.29,2024-01-01 00:00:00,2024-01-01 00:00:00
+10,CUST-0010,Barbara White,barbara.white@example.com,+1-555-8668,Non-Profit,Manufacturing,2,Sydney,SG,Brazil,11504,2023-05-05,Partner,True,Silver,77568.7,2024-01-01 00:00:00,2024-01-01 00:00:00
+11,CUST-0011,Linda Wilson,linda.wilson@example.com,+1-555-8433,Consumer,Technology,2,Dubai,AE,Australia,75612,2020-11-19,Paid Search,True,Silver,59406.53,2024-01-01 00:00:00,2024-01-01 00:00:00
+12,CUST-0012,Linda Taylor,linda.taylor@example.com,+1-555-9837,Non-Profit,Manufacturing,4,New York,SG,Australia,74042,2020-11-26,Organic,True,Silver,31415.01,2024-01-01 00:00:00,2024-01-01 00:00:00
+13,CUST-0013,Linda Thomas,linda.thomas@example.com,+1-555-2290,Consumer,Technology,4,Dubai,DE,Brazil,19071,2023-03-07,Direct,True,Bronze,12527.11,2024-01-01 00:00:00,2024-01-01 00:00:00
+14,CUST-0014,Michael Jones,michael.jones@example.com,+1-555-7932,Government,Retail,3,Singapore,BR,UAE,36365,2023-05-27,Partner,True,Silver,53746.27,2024-01-01 00:00:00,2024-01-01 00:00:00
+15,CUST-0015,Jennifer Jackson,jennifer.jackson@example.com,+1-555-2982,Consumer,Retail,8,London,NY,Australia,12757,2022-07-13,Direct,True,Gold,180023.2,2024-01-01 00:00:00,2024-01-01 00:00:00
+16,CUST-0016,Elizabeth Davis,elizabeth.davis@example.com,+1-555-4750,Enterprise,Technology,2,New York,BR,Australia,19287,2020-04-30,Direct,True,Gold,141860.35,2024-01-01 00:00:00,2024-01-01 00:00:00
+17,CUST-0017,Elizabeth Wilson,elizabeth.wilson@example.com,+1-555-8744,Government,Retail,4,São Paulo,DE,Brazil,63354,2023-03-15,Paid Search,True,Gold,108307.55,2024-01-01 00:00:00,2024-01-01 00:00:00
+18,CUST-0018,Linda Brown,linda.brown@example.com,+1-555-1887,Government,Education,6,Dubai,AE,United States,17944,2022-08-14,Social Media,True,Silver,85292.15,2024-01-01 00:00:00,2024-01-01 00:00:00
+19,CUST-0019,Richard Brown,richard.brown@example.com,+1-555-3296,SMB,Finance,4,London,AU,Germany,42742,2022-07-07,Organic,True,Silver,38851.57,2024-01-01 00:00:00,2024-01-01 00:00:00
+20,CUST-0020,Thomas Brown,thomas.brown@example.com,+1-555-3724,Enterprise,Finance,1,Berlin,DE,United Kingdom,62565,2021-04-29,Organic,True,Gold,193830.26,2024-01-01 00:00:00,2024-01-01 00:00:00
+21,CUST-0021,Barbara Jackson,barbara.jackson@example.com,+1-555-5673,Enterprise,Finance,7,Dubai,AE,Brazil,82845,2022-07-20,Partner,True,Silver,53775.41,2024-01-01 00:00:00,2024-01-01 00:00:00
+22,CUST-0022,Jessica Jones,jessica.jones@example.com,+1-555-9883,SMB,Technology,5,Dubai,AU,United States,16572,2020-04-29,Direct,True,Silver,44322.48,2024-01-01 00:00:00,2024-01-01 00:00:00
+23,CUST-0023,Jessica Garcia,jessica.garcia@example.com,+1-555-2113,Enterprise,Education,2,São Paulo,GB,Germany,25713,2020-05-20,Direct,True,Gold,170417.17,2024-01-01 00:00:00,2024-01-01 00:00:00
+24,CUST-0024,Elizabeth Johnson,elizabeth.johnson@example.com,+1-555-9565,Non-Profit,Healthcare,2,Sydney,GB,UAE,51180,2023-04-10,Paid Search,True,Silver,84425.76,2024-01-01 00:00:00,2024-01-01 00:00:00
+25,CUST-0025,David Jackson,david.jackson@example.com,+1-555-1152,SMB,Finance,5,Singapore,SG,United States,19602,2020-05-28,Direct,True,Silver,91987.69,2024-01-01 00:00:00,2024-01-01 00:00:00
+26,CUST-0026,William Wilson,william.wilson@example.com,+1-555-7054,SMB,Healthcare,6,London,DE,Brazil,81200,2021-05-15,Partner,True,Gold,176291.97,2024-01-01 00:00:00,2024-01-01 00:00:00
+27,CUST-0027,Jennifer Smith,jennifer.smith@example.com,+1-555-3200,Non-Profit,Healthcare,5,New York,NY,UAE,82512,2020-07-31,Paid Search,True,Gold,186419.45,2024-01-01 00:00:00,2024-01-01 00:00:00
+28,CUST-0028,David Taylor,david.taylor@example.com,+1-555-5325,Non-Profit,Manufacturing,4,Berlin,AU,Brazil,16658,2021-02-20,Organic,True,Gold,143804.83,2024-01-01 00:00:00,2024-01-01 00:00:00
+29,CUST-0029,Sarah Wilson,sarah.wilson@example.com,+1-555-5291,Enterprise,Retail,1,Dubai,DE,Singapore,66057,2020-09-24,Direct,True,Silver,67377.75,2024-01-01 00:00:00,2024-01-01 00:00:00
+30,CUST-0030,James Brown,james.brown@example.com,+1-555-3426,Enterprise,Finance,3,London,NY,Australia,57795,2022-01-26,Organic,True,Gold,109572.47,2024-01-01 00:00:00,2024-01-01 00:00:00
+31,CUST-0031,Patricia Miller,patricia.miller@example.com,+1-555-7658,SMB,Manufacturing,2,Dubai,GB,United Kingdom,31299,2023-02-20,Paid Search,True,Silver,71382.05,2024-01-01 00:00:00,2024-01-01 00:00:00
+32,CUST-0032,Sarah Smith,sarah.smith@example.com,+1-555-5065,SMB,Healthcare,6,London,BR,UAE,24168,2022-04-23,Social Media,True,Gold,156694.91,2024-01-01 00:00:00,2024-01-01 00:00:00
+33,CUST-0033,Maria Martin,maria.martin@example.com,+1-555-6728,SMB,Healthcare,4,São Paulo,BR,Brazil,39831,2022-07-31,Paid Search,True,Gold,163500.73,2024-01-01 00:00:00,2024-01-01 00:00:00
+34,CUST-0034,James Miller,james.miller@example.com,+1-555-5573,Government,Healthcare,6,Dubai,SG,Germany,99065,2020-05-22,Direct,True,Silver,56442.01,2024-01-01 00:00:00,2024-01-01 00:00:00
+35,CUST-0035,Richard Smith,richard.smith@example.com,+1-555-1626,Enterprise,Technology,5,Singapore,DE,Australia,51114,2021-06-27,Social Media,True,Silver,36535.0,2024-01-01 00:00:00,2024-01-01 00:00:00
+36,CUST-0036,Linda Jackson,linda.jackson@example.com,+1-555-8144,Non-Profit,Technology,4,Singapore,BR,Singapore,97900,2023-12-22,Paid Search,True,Silver,51689.78,2024-01-01 00:00:00,2024-01-01 00:00:00
+37,CUST-0037,Patricia White,patricia.white@example.com,+1-555-3041,Enterprise,Education,6,Sydney,SG,Australia,97410,2023-09-20,Social Media,True,Gold,125007.93,2024-01-01 00:00:00,2024-01-01 00:00:00
+38,CUST-0038,Richard Jackson,richard.jackson@example.com,+1-555-7211,Consumer,Education,3,Dubai,GB,Singapore,84593,2023-09-23,Referral,True,Silver,39176.18,2024-01-01 00:00:00,2024-01-01 00:00:00
+39,CUST-0039,Joseph Smith,joseph.smith@example.com,+1-555-6279,Consumer,Finance,5,Berlin,DE,UAE,38010,2023-04-02,Direct,True,Silver,42826.35,2024-01-01 00:00:00,2024-01-01 00:00:00
+40,CUST-0040,Jessica Garcia,jessica.garcia@example.com,+1-555-6491,Enterprise,Technology,5,São Paulo,BR,United Kingdom,98184,2023-07-20,Referral,True,Gold,103574.95,2024-01-01 00:00:00,2024-01-01 00:00:00
+41,CUST-0041,Elizabeth Miller,elizabeth.miller@example.com,+1-555-2193,SMB,Finance,1,Berlin,AE,Singapore,35485,2022-08-31,Partner,True,Bronze,10196.53,2024-01-01 00:00:00,2024-01-01 00:00:00
+42,CUST-0042,Joseph Martin,joseph.martin@example.com,+1-555-1090,Government,Technology,4,São Paulo,DE,United Kingdom,33053,2023-11-09,Partner,True,Silver,30366.7,2024-01-01 00:00:00,2024-01-01 00:00:00
+43,CUST-0043,Thomas Johnson,thomas.johnson@example.com,+1-555-8478,Non-Profit,Retail,4,São Paulo,DE,UAE,79616,2020-09-05,Direct,True,Gold,183576.53,2024-01-01 00:00:00,2024-01-01 00:00:00
+44,CUST-0044,Richard Harris,richard.harris@example.com,+1-555-8305,Non-Profit,Retail,7,Dubai,BR,Germany,68991,2023-01-27,Referral,True,Gold,166283.26,2024-01-01 00:00:00,2024-01-01 00:00:00
+45,CUST-0045,Elizabeth Wilson,elizabeth.wilson@example.com,+1-555-8206,Non-Profit,Technology,8,Dubai,AU,United Kingdom,45614,2021-07-16,Referral,True,Gold,125722.94,2024-01-01 00:00:00,2024-01-01 00:00:00
+46,CUST-0046,Richard Williams,richard.williams@example.com,+1-555-3503,SMB,Education,3,London,NY,Germany,63424,2023-11-22,Referral,True,Silver,47021.03,2024-01-01 00:00:00,2024-01-01 00:00:00
+47,CUST-0047,Thomas White,thomas.white@example.com,+1-555-1320,Enterprise,Manufacturing,4,Berlin,DE,United States,56105,2022-03-08,Referral,True,Gold,166745.34,2024-01-01 00:00:00,2024-01-01 00:00:00
+48,CUST-0048,Joseph White,joseph.white@example.com,+1-555-8140,Non-Profit,Finance,4,New York,DE,Australia,97670,2021-07-12,Partner,True,Silver,98157.67,2024-01-01 00:00:00,2024-01-01 00:00:00
+49,CUST-0049,Joseph Garcia,joseph.garcia@example.com,+1-555-1441,Government,Finance,3,Singapore,SG,UAE,13552,2022-12-29,Organic,True,Gold,196163.67,2024-01-01 00:00:00,2024-01-01 00:00:00
+50,CUST-0050,Sarah Jones,sarah.jones@example.com,+1-555-6363,Government,Retail,3,Berlin,AU,Australia,59692,2022-02-15,Referral,True,Bronze,11006.64,2024-01-01 00:00:00,2024-01-01 00:00:00
+51,CUST-0051,Sarah Wilson,sarah.wilson@example.com,+1-555-1853,Enterprise,Healthcare,8,London,AE,United States,95426,2023-01-09,Organic,True,Bronze,4857.27,2024-01-01 00:00:00,2024-01-01 00:00:00
+52,CUST-0052,James Davis,james.davis@example.com,+1-555-3068,SMB,Finance,1,Dubai,NY,Singapore,38569,2021-05-03,Social Media,True,Gold,124645.8,2024-01-01 00:00:00,2024-01-01 00:00:00
+53,CUST-0053,David Thomas,david.thomas@example.com,+1-555-6096,SMB,Technology,2,Singapore,NY,Australia,85470,2020-12-01,Partner,True,Gold,155780.59,2024-01-01 00:00:00,2024-01-01 00:00:00
+54,CUST-0054,Joseph Jackson,joseph.jackson@example.com,+1-555-4978,SMB,Technology,2,Dubai,BR,Australia,99687,2023-07-08,Direct,True,Gold,118827.47,2024-01-01 00:00:00,2024-01-01 00:00:00
+55,CUST-0055,Linda Johnson,linda.johnson@example.com,+1-555-9289,Consumer,Education,7,Sydney,NY,Brazil,65057,2020-05-21,Social Media,True,Gold,132642.75,2024-01-01 00:00:00,2024-01-01 00:00:00
+56,CUST-0056,Linda White,linda.white@example.com,+1-555-3885,Consumer,Education,8,Singapore,AE,Australia,90728,2022-06-10,Direct,True,Gold,141754.42,2024-01-01 00:00:00,2024-01-01 00:00:00
+57,CUST-0057,Jessica Harris,jessica.harris@example.com,+1-555-2419,Government,Healthcare,5,Berlin,GB,Brazil,70910,2021-05-17,Direct,True,Silver,65138.61,2024-01-01 00:00:00,2024-01-01 00:00:00
+58,CUST-0058,Joseph Anderson,joseph.anderson@example.com,+1-555-8988,Enterprise,Retail,8,Sydney,BR,Australia,54608,2021-01-07,Referral,True,Gold,170339.61,2024-01-01 00:00:00,2024-01-01 00:00:00
+59,CUST-0059,David Smith,david.smith@example.com,+1-555-9004,Non-Profit,Manufacturing,4,São Paulo,GB,UAE,72402,2022-04-12,Partner,True,Bronze,18036.98,2024-01-01 00:00:00,2024-01-01 00:00:00
+60,CUST-0060,Jessica Harris,jessica.harris@example.com,+1-555-4986,Enterprise,Healthcare,2,Dubai,SG,Australia,72031,2022-04-08,Direct,True,Silver,59552.88,2024-01-01 00:00:00,2024-01-01 00:00:00
+61,CUST-0061,Patricia White,patricia.white@example.com,+1-555-5438,Non-Profit,Healthcare,6,Sydney,GB,United States,35242,2022-07-18,Referral,True,Silver,71010.29,2024-01-01 00:00:00,2024-01-01 00:00:00
+62,CUST-0062,Linda Garcia,linda.garcia@example.com,+1-555-9595,SMB,Manufacturing,4,Sydney,NY,Brazil,35443,2021-07-20,Referral,True,Gold,147982.33,2024-01-01 00:00:00,2024-01-01 00:00:00
+63,CUST-0063,Elizabeth Thomas,elizabeth.thomas@example.com,+1-555-3073,SMB,Healthcare,5,New York,NY,Singapore,48290,2022-12-29,Partner,True,Bronze,3815.53,2024-01-01 00:00:00,2024-01-01 00:00:00
+64,CUST-0064,Michael Martin,michael.martin@example.com,+1-555-8843,Enterprise,Finance,1,Sydney,GB,United States,43092,2022-08-19,Social Media,True,Gold,115238.78,2024-01-01 00:00:00,2024-01-01 00:00:00
+65,CUST-0065,Linda Williams,linda.williams@example.com,+1-555-1878,Government,Retail,8,London,BR,Singapore,49824,2023-07-13,Organic,True,Bronze,15742.35,2024-01-01 00:00:00,2024-01-01 00:00:00
+66,CUST-0066,Elizabeth Brown,elizabeth.brown@example.com,+1-555-4697,Non-Profit,Manufacturing,7,Berlin,DE,Germany,48974,2023-06-20,Direct,True,Gold,121657.21,2024-01-01 00:00:00,2024-01-01 00:00:00
+67,CUST-0067,Sarah Taylor,sarah.taylor@example.com,+1-555-4404,Non-Profit,Education,1,London,AU,UAE,20641,2020-07-22,Paid Search,True,Gold,122316.55,2024-01-01 00:00:00,2024-01-01 00:00:00
+68,CUST-0068,Elizabeth Garcia,elizabeth.garcia@example.com,+1-555-8381,Non-Profit,Education,2,Singapore,DE,Australia,14278,2022-04-16,Paid Search,True,Silver,32149.99,2024-01-01 00:00:00,2024-01-01 00:00:00
+69,CUST-0069,Jennifer Taylor,jennifer.taylor@example.com,+1-555-4241,Government,Finance,2,New York,SG,United Kingdom,94886,2021-06-25,Paid Search,True,Gold,137789.6,2024-01-01 00:00:00,2024-01-01 00:00:00
+70,CUST-0070,David Jones,david.jones@example.com,+1-555-5728,Enterprise,Finance,1,New York,DE,UAE,49857,2021-09-21,Partner,True,Silver,34018.64,2024-01-01 00:00:00,2024-01-01 00:00:00
+71,CUST-0071,Joseph Wilson,joseph.wilson@example.com,+1-555-1653,Non-Profit,Finance,8,Dubai,AU,Singapore,42816,2023-05-09,Organic,True,Silver,88114.01,2024-01-01 00:00:00,2024-01-01 00:00:00
+72,CUST-0072,Robert Davis,robert.davis@example.com,+1-555-5415,Non-Profit,Manufacturing,1,New York,BR,Brazil,32962,2023-10-08,Social Media,True,Gold,199914.91,2024-01-01 00:00:00,2024-01-01 00:00:00
+73,CUST-0073,Thomas Wilson,thomas.wilson@example.com,+1-555-2494,SMB,Finance,7,Sydney,DE,Australia,52081,2022-10-04,Partner,True,Gold,127322.16,2024-01-01 00:00:00,2024-01-01 00:00:00
+74,CUST-0074,Linda Garcia,linda.garcia@example.com,+1-555-7561,Consumer,Manufacturing,7,New York,DE,United States,51224,2021-08-13,Referral,True,Gold,139041.06,2024-01-01 00:00:00,2024-01-01 00:00:00
+75,CUST-0075,Richard Brown,richard.brown@example.com,+1-555-8569,Government,Finance,1,New York,GB,Singapore,57419,2023-01-16,Direct,True,Gold,131874.42,2024-01-01 00:00:00,2024-01-01 00:00:00
+76,CUST-0076,Jessica Harris,jessica.harris@example.com,+1-555-5719,Enterprise,Finance,4,Dubai,DE,United States,13783,2020-09-25,Partner,True,Silver,54144.19,2024-01-01 00:00:00,2024-01-01 00:00:00
+77,CUST-0077,Elizabeth Garcia,elizabeth.garcia@example.com,+1-555-4681,Consumer,Technology,1,Berlin,NY,UAE,30181,2020-07-09,Social Media,True,Gold,110898.03,2024-01-01 00:00:00,2024-01-01 00:00:00
+78,CUST-0078,Jennifer Wilson,jennifer.wilson@example.com,+1-555-8483,Government,Manufacturing,8,London,DE,United Kingdom,88561,2021-05-14,Direct,True,Gold,196068.68,2024-01-01 00:00:00,2024-01-01 00:00:00
+79,CUST-0079,Michael Williams,michael.williams@example.com,+1-555-5377,Consumer,Technology,7,Sydney,AE,Australia,86931,2022-11-05,Direct,True,Silver,68635.17,2024-01-01 00:00:00,2024-01-01 00:00:00
+80,CUST-0080,Jessica Jones,jessica.jones@example.com,+1-555-9903,Government,Finance,8,Berlin,AU,Brazil,34727,2023-02-04,Partner,True,Silver,69679.66,2024-01-01 00:00:00,2024-01-01 00:00:00
+81,CUST-0081,Elizabeth Jackson,elizabeth.jackson@example.com,+1-555-7246,SMB,Finance,7,Dubai,BR,Brazil,95461,2022-08-26,Paid Search,True,Bronze,9685.81,2024-01-01 00:00:00,2024-01-01 00:00:00
+82,CUST-0082,Jessica Johnson,jessica.johnson@example.com,+1-555-2633,SMB,Manufacturing,6,Berlin,NY,UAE,28894,2022-06-20,Social Media,True,Gold,174070.36,2024-01-01 00:00:00,2024-01-01 00:00:00
+83,CUST-0083,Michael Williams,michael.williams@example.com,+1-555-7512,Government,Education,5,New York,BR,Australia,98389,2023-11-19,Direct,True,Silver,68373.69,2024-01-01 00:00:00,2024-01-01 00:00:00
+84,CUST-0084,Joseph Anderson,joseph.anderson@example.com,+1-555-5708,Government,Retail,1,Dubai,NY,Germany,22903,2021-04-25,Partner,True,Gold,123874.43,2024-01-01 00:00:00,2024-01-01 00:00:00
+85,CUST-0085,Linda Harris,linda.harris@example.com,+1-555-6314,SMB,Technology,5,Sydney,AU,Australia,66450,2020-04-04,Paid Search,True,Gold,180781.39,2024-01-01 00:00:00,2024-01-01 00:00:00
+86,CUST-0086,Elizabeth White,elizabeth.white@example.com,+1-555-7267,Non-Profit,Manufacturing,3,Dubai,GB,Germany,86435,2020-06-10,Paid Search,True,Silver,34826.75,2024-01-01 00:00:00,2024-01-01 00:00:00
+87,CUST-0087,Elizabeth Harris,elizabeth.harris@example.com,+1-555-8622,Consumer,Healthcare,8,Dubai,SG,United Kingdom,19681,2020-01-20,Social Media,True,Silver,51810.01,2024-01-01 00:00:00,2024-01-01 00:00:00
+88,CUST-0088,Patricia Taylor,patricia.taylor@example.com,+1-555-4263,Government,Finance,5,São Paulo,DE,United States,41091,2021-09-10,Social Media,True,Silver,91910.33,2024-01-01 00:00:00,2024-01-01 00:00:00
+89,CUST-0089,Patricia Taylor,patricia.taylor@example.com,+1-555-7484,Consumer,Healthcare,1,New York,SG,Brazil,99889,2023-09-10,Partner,True,Gold,195610.95,2024-01-01 00:00:00,2024-01-01 00:00:00
+90,CUST-0090,Maria Martin,maria.martin@example.com,+1-555-4588,Consumer,Education,4,London,SG,Australia,98835,2021-12-22,Partner,True,Gold,121805.93,2024-01-01 00:00:00,2024-01-01 00:00:00
+91,CUST-0091,Michael Brown,michael.brown@example.com,+1-555-6977,Enterprise,Education,5,London,NY,Australia,52823,2020-03-09,Partner,True,Gold,157933.49,2024-01-01 00:00:00,2024-01-01 00:00:00
+92,CUST-0092,Sarah Garcia,sarah.garcia@example.com,+1-555-9697,SMB,Manufacturing,3,Sydney,BR,United Kingdom,43681,2022-01-19,Social Media,True,Gold,157516.05,2024-01-01 00:00:00,2024-01-01 00:00:00
+93,CUST-0093,Jennifer Anderson,jennifer.anderson@example.com,+1-555-4696,Enterprise,Education,8,Dubai,AE,Germany,83048,2020-10-15,Referral,True,Gold,192615.77,2024-01-01 00:00:00,2024-01-01 00:00:00
+94,CUST-0094,Robert Jackson,robert.jackson@example.com,+1-555-7038,Enterprise,Education,5,Dubai,AE,Australia,86619,2022-07-20,Social Media,True,Gold,107777.89,2024-01-01 00:00:00,2024-01-01 00:00:00
+95,CUST-0095,Patricia Brown,patricia.brown@example.com,+1-555-6374,SMB,Manufacturing,8,London,AE,United States,93283,2023-02-23,Social Media,True,Bronze,5979.91,2024-01-01 00:00:00,2024-01-01 00:00:00
+96,CUST-0096,Jennifer White,jennifer.white@example.com,+1-555-5986,Enterprise,Finance,3,New York,NY,United Kingdom,80457,2020-03-17,Paid Search,True,Bronze,10024.02,2024-01-01 00:00:00,2024-01-01 00:00:00
+97,CUST-0097,Joseph Harris,joseph.harris@example.com,+1-555-7797,Consumer,Education,7,New York,BR,Germany,90694,2020-11-12,Social Media,True,Gold,117880.73,2024-01-01 00:00:00,2024-01-01 00:00:00
+98,CUST-0098,David Johnson,david.johnson@example.com,+1-555-6942,Consumer,Technology,4,Dubai,AU,Singapore,94518,2021-04-28,Referral,True,Silver,89233.23,2024-01-01 00:00:00,2024-01-01 00:00:00
+99,CUST-0099,Maria Jackson,maria.jackson@example.com,+1-555-2501,Consumer,Education,4,London,AE,UAE,88269,2022-07-20,Organic,True,Gold,193673.17,2024-01-01 00:00:00,2024-01-01 00:00:00
+100,CUST-0100,Maria Anderson,maria.anderson@example.com,+1-555-2124,SMB,Manufacturing,3,London,SG,United Kingdom,40539,2021-02-24,Referral,True,Gold,157608.64,2024-01-01 00:00:00,2024-01-01 00:00:00
